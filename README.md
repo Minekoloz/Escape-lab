@@ -15,7 +15,7 @@ Escape Lab არის მარტივი ინტერაქტიულ�
 - Toastr
 - LocalStorage
 ## გაშვება
-ბრაუზერში გახსენი `https://minekoloz.github.io/Escape-lab/`.
+ბრაუზერში გახსენი `[https://minekoloz.github.io/Escape-lab/](https://minekoloz.github.io/Escape-lab/)`.
 ## პროექტის ფაილები
 - `index.html` — გვერდის სტრუქტურა
 - `main.scss` და `main.css` — გვერდის სტილები
